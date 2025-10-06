@@ -4,22 +4,22 @@ import { Phone, ArrowRight } from "lucide-react";
 
 const services = [
   {
-    title: "Disaster Restoration",
-    description: "Complete disaster restoration services for properties affected by fire, water, storm, or mold damage.",
+    title: "Commercial Construction",
+    description: "Ground-up construction and site development for commercial properties across the southern U.S.",
+    features: ["Ground-Up Construction", "Site Development", "Buildouts & Renovations", "Project Management"],
+    href: "/disaster-restoration/construction-services"
+  },
+  {
+    title: "Emergency Restoration",
+    description: "Fast, reliable disaster response for fire, water, storm, and mold damage restoration.",
     features: ["Fire Damage", "Water Damage", "Storm Damage", "Mold Remediation"],
     href: "/disaster-restoration"
   },
   {
-    title: "Cleaning Services",
-    description: "Professional cleaning services for properties after disaster damage restoration.",
-    features: ["Post-Disaster Cleaning", "Sanitization", "Carpet Cleaning", "Air Duct Cleaning"],
+    title: "Facilities Maintenance",
+    description: "Integrated facilities maintenance including specialized cleaning, janitorial, and roofing services.",
+    features: ["Cleaning & Janitorial", "Commercial Roofing", "Preventive Maintenance", "Long-term Care"],
     href: "/disaster-restoration/cleaning-services"
-  },
-  {
-    title: "Roofing Services",
-    description: "Emergency roofing services for properties damaged by storms, fire, or other disasters.",
-    features: ["Emergency Repairs", "Storm Damage", "Fire Damage", "Preventive Maintenance"],
-    href: "/disaster-restoration/roofing-services"
   }
 ];
 
@@ -29,14 +29,14 @@ const Services = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <div className="inline-flex items-center px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4">
-            Our Disaster Restoration Services
+            2025 Aggie 100 Honoree
           </div>
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary mb-4 leading-tight">
-            Professional Disaster Restoration for Texas
+            Construct. Clean. Restore.
           </h2>
           <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
-            United CCR delivers premium disaster restoration services for Texas properties affected by fire, water, storm, or mold damage. 
-            From emergency response to complete restoration, we provide fast response.
+            Your go-to team for commercial construction, cleaning, maintenance, and restoration across the southern U.S. 
+            Expert craftsmanship with long-term facility care and fast, reliable disaster response.
           </p>
         </div>
 
@@ -95,8 +95,8 @@ const Services = () => {
                 Our Mission
               </h3>
               <p className="text-white/90 mb-8 text-lg max-w-2xl mx-auto leading-relaxed">
-                We're proud to introduce United CCR<br className="hidden sm:block" /> (Construct, Clean, Restore) - your trusted partner for disaster restoration across Texas. 
-                With a commitment to fast response, flawless execution, and uncompromising quality, United CCR is here to restore your property after disaster strikes.
+                We are a go-to team for commercial construction, cleaning, maintenance, and restoration across the southern U.S. 
+                Our team combines expert craftsmanship with long-term facility care and fast, reliable disaster response—so your operations stay strong, safe, and uninterrupted.
               </p>
               <a href="tel:8326837433">
                 <Button variant="corporate" size="lg" className="text-lg px-8 py-4 h-auto shadow-lg hover:shadow-xl transition-all duration-300">

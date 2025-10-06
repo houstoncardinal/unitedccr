@@ -55,10 +55,10 @@ const Contact = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary mb-4 leading-tight">
-            Need Disaster Restoration Assistance?
+            Need Construction or Restoration Assistance?
           </h2>
           <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
-            Have a question? We have <strong>answers</strong>. United CCR is here to help Texas properties with disaster restoration services after fire, water, storm, or mold damage.
+            Have a question? We have <strong>answers</strong>. United CCR is here to help with commercial construction, cleaning, maintenance, and disaster restoration across the southern U.S.
           </p>
         </div>
 
@@ -75,10 +75,19 @@ const Contact = () => {
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                            <a href="tel:8326837433" className="text-xl md:text-2xl font-bold text-primary mb-2 hover:text-primary-dark transition-colors">
-              (832) 683-7433
-            </a>
-                <p className="text-muted-foreground">Available for fast response service</p>
+                <div className="space-y-3">
+                  <div>
+                    <div className="font-semibold text-primary mb-1">Project Manager</div>
+                    <div className="text-lg font-bold">Cody Allen Tatum</div>
+                  </div>
+                  <a href="tel:8326837433" className="text-xl md:text-2xl font-bold text-primary hover:text-primary-dark transition-colors block">
+                    (832) 683-7433
+                  </a>
+                  <a href="mailto:services@unitedccr.com" className="text-base text-primary hover:text-primary-dark transition-colors block">
+                    services@unitedccr.com
+                  </a>
+                  <p className="text-sm text-muted-foreground">Available for fast response service</p>
+                </div>
               </CardContent>
             </Card>
 
@@ -92,9 +101,9 @@ const Contact = () => {
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="text-lg md:text-xl font-semibold mb-2">Based in Cypress, TX</div>
-                <div className="text-muted-foreground mb-2">Serving Texas statewide</div>
-                <p className="text-muted-foreground">Texas properties trust United CCR</p>
+                <div className="text-lg md:text-xl font-semibold mb-2">Headquarters: Cypress, TX</div>
+                <div className="text-muted-foreground mb-2">Serving the Southern U.S.</div>
+                <p className="text-sm text-muted-foreground">Texas & Southern U.S. properties trust United CCR</p>
               </CardContent>
             </Card>
 
@@ -108,12 +117,14 @@ const Contact = () => {
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="space-y-1 text-muted-foreground">
-                  <div className="font-semibold text-primary">Disaster Restoration Focus</div>
-                  <div>• Fire Damage Restoration</div>
-                  <div>• Water Damage Restoration</div>
-                  <div>• Storm Damage Restoration</div>
-                  <div>• Mold Damage Remediation</div>
+                <div className="space-y-1 text-muted-foreground text-sm">
+                  <div className="font-semibold text-primary mb-2">Our Services:</div>
+                  <div>• Ground-Up Construction & Site Development</div>
+                  <div>• Commercial Roofing, Buildouts & Renovations</div>
+                  <div>• Specialized Cleaning & Janitorial Services</div>
+                  <div>• Integrated Facilities Maintenance</div>
+                  <div>• Emergency Restoration</div>
+                  <div>• Disaster Recovery</div>
                 </div>
               </CardContent>
             </Card>
@@ -126,10 +137,10 @@ const Contact = () => {
               <CardContent>
                 <p className="text-muted-foreground mb-4">
                   United CCR's team members are committed to fast response, flawless execution, and uncompromising quality. 
-                  We're here to restore your property after disaster strikes.
+                  Our expert craftsmanship with long-term facility care keeps your operations strong, safe, and uninterrupted.
                 </p>
                 <p className="text-muted-foreground">
-                  Call our team at <a href="tel:8326837433" className="font-semibold text-primary hover:text-primary-dark transition-colors">(832) 683-7433</a> to learn how United CCR can help restore your Texas property after disaster!
+                  Call our team at <a href="tel:8326837433" className="font-semibold text-primary hover:text-primary-dark transition-colors">(832) 683-7433</a> or email <a href="mailto:services@unitedccr.com" className="font-semibold text-primary hover:text-primary-dark transition-colors">services@unitedccr.com</a> to learn how United CCR can help with your project!
                 </p>
               </CardContent>
             </Card>
@@ -200,12 +211,12 @@ const Contact = () => {
                     required
                   >
                     <option value="">Select a service...</option>
-                    <option value="fire-damage">Fire Damage Restoration</option>
-                    <option value="water-damage">Water Damage Restoration</option>
-                    <option value="storm-damage">Storm Damage Restoration</option>
-                    <option value="mold-remediation">Mold Damage Remediation</option>
-                    <option value="cleaning">Cleaning Services</option>
-                    <option value="roofing">Roofing Services</option>
+                    <option value="construction">Ground-Up Construction & Site Development</option>
+                    <option value="roofing">Commercial Roofing, Buildouts & Renovations</option>
+                    <option value="cleaning">Specialized Cleaning & Janitorial Services</option>
+                    <option value="maintenance">Integrated Facilities Maintenance</option>
+                    <option value="emergency">Emergency Restoration</option>
+                    <option value="disaster">Disaster Recovery</option>
                     <option value="other">Other</option>
                   </select>
                 </div>

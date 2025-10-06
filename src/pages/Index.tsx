@@ -17,12 +17,12 @@ const Index = () => {
       "@type": "LocalBusiness",
       "name": "United CCR",
       "alternateName": "United Construct Clean Restore",
-      "description": "Professional disaster restoration services in Texas. Emergency response for fire damage, water damage, storm damage, and mold remediation.",
+      "description": "Commercial construction, cleaning, maintenance, and restoration across the southern U.S. Expert craftsmanship with long-term facility care and fast, reliable disaster response.",
       "url": "https://unitedccr.com",
       "logo": "https://unitedccr.com/emblem.jpg",
       "image": "https://unitedccr.com/thumbnail.png",
               "telephone": "+1-832-683-7433",
-      "email": "info@unitedccr.com",
+      "email": "services@unitedccr.com",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Cypress",
@@ -161,8 +161,8 @@ const Index = () => {
   return (
     <>
       <SEOHead
-        title="United CCR - Disaster Restoration Services in Texas | Fire, Water, Storm & Mold Damage"
-        description="Professional disaster restoration services in Texas. Emergency response for fire damage, water damage, storm damage, and mold remediation. Licensed, insured, and serving Houston & statewide."
+        title="United CCR - Commercial Construction & Disaster Restoration | Texas & Southern U.S."
+        description="2025 Aggie 100 Honoree. Commercial construction, cleaning, maintenance, and disaster restoration across the southern U.S. Expert craftsmanship with 24/7 emergency response."
         keywords="disaster restoration, fire damage restoration, water damage restoration, storm damage restoration, mold remediation, Texas, Houston, emergency response, property restoration, United CCR, emergency restoration services"
         canonical="https://unitedccr.com"
         schema={schema}

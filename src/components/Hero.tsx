@@ -24,8 +24,12 @@ const Hero = () => {
           </h1>
           
           <p className="text-lg sm:text-xl md:text-2xl mb-6 md:mb-8 text-white/95 max-w-2xl leading-relaxed drop-shadow-lg">
-            Your trusted partner for disaster restoration across Texas. Emergency response for fire, water, storm, and mold damage. Licensed, insured, and serving Houston & statewide.
+            Your go-to team for commercial construction, cleaning, maintenance, and restoration across the southern U.S. Expert craftsmanship with long-term facility care and fast, reliable disaster response.
           </p>
+          
+          <div className="inline-block bg-white/10 backdrop-blur-sm border border-white/20 rounded-lg px-4 py-2 mb-6">
+            <p className="text-sm md:text-base font-bold text-white drop-shadow-lg">🎉 2025 Aggie 100 Honoree</p>
+          </div>
 
           <div className="flex flex-col sm:flex-row gap-4 mb-8 md:mb-12">
             <a href="tel:8326837433" className="w-full sm:w-auto">

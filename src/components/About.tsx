@@ -29,11 +29,17 @@ const About = () => {
       <div className="container mx-auto px-4">
         {/* Mission Statement */}
         <div className="text-center mb-16">
+          <div className="inline-block bg-primary/10 border border-primary/20 rounded-lg px-6 py-3 mb-6">
+            <p className="text-lg font-bold text-primary">🎉 2025 Aggie 100 Honoree</p>
+          </div>
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary mb-6 leading-tight">
             We're proud to introduce United CCR<br className="hidden sm:block" /> (Construct, Clean, Restore)
           </h2>
-          <p className="text-lg md:text-xl text-muted-foreground max-w-4xl mx-auto">
-            Your trusted partner for disaster restoration across Texas. From corporate offices and medical facilities to luxury retail and large-scale developments, our mission is simple. Build with precision, maintain with care, restore with speed. With a commitment to fast response, flawless execution, and uncompromising quality, United CCR is here to restore your property after disaster strikes.
+          <p className="text-lg md:text-xl text-muted-foreground max-w-4xl mx-auto mb-4">
+            We are a go-to team for commercial construction, cleaning, maintenance, and restoration across the southern U.S. Our team combines expert craftsmanship with long-term facility care and fast, reliable disaster response—so your operations stay strong, safe, and uninterrupted.
+          </p>
+          <p className="text-base md:text-lg text-muted-foreground max-w-3xl mx-auto">
+            From corporate offices and medical facilities to luxury retail and large-scale developments, our mission is simple: Build with precision, maintain with care, restore with speed.
           </p>
         </div>
 
