@@ -3,60 +3,41 @@ import { Phone, Clock, ChevronDown, Menu, X, Facebook } from "lucide-react";
 import { useState, useRef, useEffect } from "react";
 
 const Header = () => {
-  const [isDisasterMenuOpen, setIsDisasterMenuOpen] = useState(false);
+  const [isServicesMenuOpen, setIsServicesMenuOpen] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [isMobileDisasterMenuOpen, setIsMobileDisasterMenuOpen] = useState(false);
+  const [isMobileServicesMenuOpen, setIsMobileServicesMenuOpen] = useState(false);
   const menuRef = useRef<HTMLDivElement>(null);
   const timeoutRef = useRef<NodeJS.Timeout | null>(null);
 
-  const disasterServices = [
+  const megaMenuCategories = [
     {
-      title: "Fire Damage Restoration",
-      description: "Complete fire damage cleanup, smoke removal, and structural restoration",
-      href: "/disaster-restoration/fire-damage"
+      title: "Construction Services",
+      description:
+        "Roofing — flat and shingle roofs, metal and wood framing · Exterior — brick, stucco, EIFS, metal · Interior — framing, sheetrock, paint, carpentry, cabinetry",
+      href: "/disaster-restoration/construction-services",
     },
     {
-      title: "Water Damage Restoration", 
-      description: "Rapid water extraction, drying, and restoration to prevent mold growth",
-      href: "/disaster-restoration/water-damage"
-    },
-    {
-      title: "Storm Damage Restoration",
-      description: "Emergency storm damage repair including roof, siding, and structural restoration",
-      href: "/disaster-restoration/storm-damage"
-    },
-    {
-      title: "Mold Damage Remediation",
-      description: "Professional mold inspection, removal, and prevention services",
-      href: "/disaster-restoration/mold-remediation"
+      title: "Disaster Restoration",
+      description: "Fire, water, storm, and mold damage restoration services.",
+      href: "/disaster-restoration",
     },
     {
       title: "Cleaning Services",
-      description: "Hazardous, specialized, and standard cleaning for all situations",
-      href: "/disaster-restoration/cleaning-services"
+      description: "Hazardous, specialized, and standard cleaning services.",
+      href: "/disaster-restoration/cleaning-services",
     },
-    {
-      title: "Roofing Services",
-      description: "Complete roofing solutions from repairs to full replacement",
-      href: "/disaster-restoration/roofing-services"
-    },
-    {
-      title: "Construction Services",
-      description: "Disaster reconstruction, emergency repairs, and post-disaster construction",
-      href: "/disaster-restoration/construction-services"
-    }
   ];
 
   const handleMouseEnter = () => {
     if (timeoutRef.current) {
       clearTimeout(timeoutRef.current);
     }
-    setIsDisasterMenuOpen(true);
+    setIsServicesMenuOpen(true);
   };
 
   const handleMouseLeave = () => {
     timeoutRef.current = setTimeout(() => {
-      setIsDisasterMenuOpen(false);
+      setIsServicesMenuOpen(false);
     }, 150); // Small delay to prevent accidental closing
   };
 
@@ -90,7 +71,7 @@ const Header = () => {
               Home
             </a>
             
-            {/* Disaster Restoration Mega Menu */}
+            {/* Services Mega Menu */}
             <div 
               ref={menuRef}
               className="relative"
@@ -100,36 +81,28 @@ const Header = () => {
               <button
                 className="flex items-center space-x-1 text-foreground hover:text-primary transition-colors font-medium py-8"
               >
-                <span>Disaster Restoration</span>
-                <ChevronDown className={`h-4 w-4 transition-transform duration-200 ${isDisasterMenuOpen ? 'rotate-180' : ''}`} />
+                <span>Services</span>
+                <ChevronDown className={`h-4 w-4 transition-transform duration-200 ${isServicesMenuOpen ? 'rotate-180' : ''}`} />
               </button>
               
               {/* Mega Menu */}
-              {isDisasterMenuOpen && (
-                <div className="absolute top-full left-0 w-[500px] bg-white shadow-2xl rounded-xl border border-gray-200 p-6 mt-2 z-50">
-                  <div className="grid grid-cols-1 gap-3">
-                    {disasterServices.map((service, index) => (
+              {isServicesMenuOpen && (
+                <div className="absolute top-full left-0 w-[640px] bg-white shadow-2xl rounded-xl border border-gray-200 p-6 mt-2 z-50">
+                  <div className="grid grid-cols-1 gap-6">
+                    {megaMenuCategories.map((category, index) => (
                       <a
                         key={index}
-                        href={service.href}
-                        className="block p-3 rounded-lg hover:bg-gray-50 transition-all duration-300 group border border-transparent hover:border-primary/20"
+                        href={category.href}
+                        className="block p-4 rounded-xl hover:bg-gray-50 transition-colors group border border-transparent hover:border-primary/20"
                       >
-                        <h4 className="font-semibold text-primary group-hover:text-primary-dark transition-colors mb-1 text-sm">
-                          {service.title}
+                        <h4 className="font-semibold text-primary group-hover:text-primary-dark transition-colors mb-1 text-base">
+                          {category.title}
                         </h4>
-                        <p className="text-xs text-muted-foreground leading-relaxed">
-                          {service.description}
+                        <p className="text-sm text-muted-foreground leading-relaxed">
+                          {category.description}
                         </p>
                       </a>
                     ))}
-                  </div>
-                  <div className="mt-4 pt-4 border-t border-gray-200">
-                    <a
-                      href="/disaster-restoration"
-                      className="block text-center bg-primary text-white py-2 px-4 rounded-lg hover:bg-primary-dark transition-colors font-medium shadow-lg hover:shadow-xl text-sm"
-                    >
-                      View All Disaster Services
-                    </a>
                   </div>
                 </div>
               )}
@@ -187,34 +160,27 @@ const Header = () => {
                   Home
                 </a>
                 
-                {/* Mobile Disaster Restoration Menu */}
+                {/* Mobile Services Menu */}
                 <div className="space-y-2">
                   <button
-                    onClick={() => setIsMobileDisasterMenuOpen(!isMobileDisasterMenuOpen)}
+                    onClick={() => setIsMobileServicesMenuOpen(!isMobileServicesMenuOpen)}
                     className="flex items-center space-x-2 text-foreground hover:text-primary transition-colors font-medium py-2"
                   >
-                    <span>Disaster Restoration</span>
-                    <ChevronDown className={`h-4 w-4 transition-transform duration-200 ${isMobileDisasterMenuOpen ? 'rotate-180' : ''}`} />
+                    <span>Services</span>
+                    <ChevronDown className={`h-4 w-4 transition-transform duration-200 ${isMobileServicesMenuOpen ? 'rotate-180' : ''}`} />
                   </button>
-                  {isMobileDisasterMenuOpen && (
+                  {isMobileServicesMenuOpen && (
                     <div className="space-y-1">
-                      {disasterServices.map((service, index) => (
+                      {megaMenuCategories.map((category, index) => (
                         <a
                           key={index}
-                          href={service.href}
+                          href={category.href}
                           className="block text-sm text-muted-foreground hover:text-primary transition-colors py-2 pl-4"
                           onClick={() => setIsMobileMenuOpen(false)}
                         >
-                          {service.title}
+                          {category.title}
                         </a>
                       ))}
-                      <a
-                        href="/disaster-restoration"
-                        className="block text-sm text-primary hover:text-primary-dark transition-colors py-2 pl-4 font-medium"
-                        onClick={() => setIsMobileMenuOpen(false)}
-                      >
-                        View All Services
-                      </a>
                     </div>
                   )}
                 </div>

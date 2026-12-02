@@ -149,7 +149,7 @@ const About = () => {
                   Your Trusted Partner in Texas
                 </h1>
                 <p className="text-xl md:text-2xl mb-8 text-muted-foreground">
-                  Delivering premium construction, cleaning & maintenance, and restoration services for Texas businesses since our founding.
+                  Delivering premium construction, cleaning & maintenance, and restoration services for Texas properties since our founding.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <a href="tel:8326837433">

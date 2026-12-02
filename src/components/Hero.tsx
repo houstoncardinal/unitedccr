@@ -20,7 +20,7 @@ const Hero = () => {
         <div className="max-w-4xl text-white">
           <div className="text-base md:text-lg font-semibold text-white mb-3 drop-shadow-lg">UNITED CCR</div>
           <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-4 md:mb-6 drop-shadow-xl">
-            Construct, Clean, Restore<span className="text-blue-900">.</span>
+            Construct. Clean. Restore.
           </h1>
           
           <p className="text-lg sm:text-xl md:text-2xl mb-6 md:mb-8 text-white/95 max-w-2xl leading-relaxed drop-shadow-lg">
@@ -58,9 +58,6 @@ const Hero = () => {
             </div>
             <div className="flex items-center space-x-2">
               <span className="font-semibold text-xs md:text-sm lg:text-base drop-shadow-md">Texas Properties Trust Us</span>
-            </div>
-            <div className="flex items-center space-x-2">
-              <span className="font-semibold text-xs md:text-sm lg:text-base drop-shadow-md">Disaster Restoration Focus</span>
             </div>
           </div>
         </div>

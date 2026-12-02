@@ -125,6 +125,9 @@ const Contact = () => {
                   <div>• Integrated Facilities Maintenance</div>
                   <div>• Emergency Restoration</div>
                   <div>• Disaster Recovery</div>
+                  <div>• Government Facilities</div>
+                  <div>• Luxury Residential</div>
+                  <div>• Multifamily Facilities</div>
                 </div>
               </CardContent>
             </Card>

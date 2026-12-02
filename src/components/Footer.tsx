@@ -54,7 +54,7 @@ const Footer = () => {
             <h3 className="text-lg font-semibold mb-4">Contact Info</h3>
             <div className="space-y-4 text-white/80">
               <div>
-                <div className="font-semibold mb-1">Project Manager</div>
+                <div className="font-semibold mb-1">Owner</div>
                 <div className="text-sm mb-2">Cody Allen Tatum</div>
               </div>
               <div className="flex items-center space-x-3">

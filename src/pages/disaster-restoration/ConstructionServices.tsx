@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Phone, ArrowRight, Building, Home, Hammer, Wrench, PaintBucket, Zap, Clock, Shield, CheckCircle } from "lucide-react";
+import { Phone, ArrowRight, Building, Home, Hammer, PaintBucket, Clock, Shield } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SEOHead from "@/components/SEOHead";
@@ -8,78 +8,78 @@ import SEOHead from "@/components/SEOHead";
 const ConstructionServices = () => {
   const services = [
     {
-      title: "Disaster Reconstruction",
-      description: "Complete reconstruction of properties damaged by disasters",
-      icon: Building
-    },
-    {
-      title: "Emergency Repairs",
-      description: "Emergency structural repairs and stabilization",
+      title: "Roofing Services",
+      description: "All flat roof and shingle roof applications, metal roofing systems, and complete roof replacement.",
       icon: Home
     },
     {
-      title: "Post-Disaster Construction",
-      description: "Construction services after fire, water, or storm damage",
+      title: "Framing Services",
+      description: "Metal and wood framing for commercial and residential structures of all sizes.",
       icon: Hammer
     },
     {
-      title: "Restoration Construction",
-      description: "Complete restoration construction and rebuilding",
-      icon: Wrench
+      title: "Exterior Services",
+      description: "Brick, stucco, EIFS, and metal exterior applications with professional craftsmanship.",
+      icon: Building
+    },
+    {
+      title: "Interior Services",
+      description: "Framing, sheetrock, paint, carpentry, cabinetry, and complete interior finishes.",
+      icon: PaintBucket
     }
   ];
 
   const processSteps = [
     {
       step: "1",
-      title: "Damage Assessment",
-      description: "Comprehensive assessment of disaster damage and structural integrity"
+      title: "Consultation & Assessment",
+      description: "Detailed consultation to assess your construction needs and project scope."
     },
     {
-      step: "2", 
-      title: "Emergency Stabilization",
-      description: "Immediate structural stabilization to prevent further damage"
+      step: "2",
+      title: "Planning & Design",
+      description: "Custom planning and design for roofing, framing, exterior, and interior work."
     },
     {
       step: "3",
-      title: "Reconstruction Planning",
-      description: "Detailed planning for complete reconstruction and restoration"
+      title: "Professional Installation",
+      description: "Expert craftsmanship with metal and wood framing, brick, stucco, EIFS, and interior finishes."
     },
     {
       step: "4",
-      title: "Complete Construction",
-      description: "Full construction and restoration to pre-disaster condition"
+      title: "Final Inspection & Walkthrough",
+      description: "Comprehensive final inspection to ensure quality and your complete satisfaction."
     }
   ];
 
   const whyChooseUs = [
     {
-      title: "Emergency Response",
-      description: "Emergency response for all construction emergencies",
-      icon: Clock
-    },
-    {
-      title: "Certified Technicians",
-      description: "Licensed and certified construction professionals",
+      title: "Licensed Professionals",
+      description: "Fully licensed and insured construction professionals serving Texas.",
       icon: Shield
     },
     {
-      title: "Insurance Coordination",
-      description: "Direct work with insurance companies to streamline claims",
-      icon: CheckCircle
+      title: "Expert Craftsmanship",
+      description: "Skilled tradespeople with expertise in roofing, framing, exterior, and interior work.",
+      icon: Hammer
     },
     {
-      title: "Advanced Equipment",
-      description: "State-of-the-art equipment for complete construction services",
-      icon: Zap
+      title: "Quality Materials",
+      description: "Premium materials for brick, stucco, EIFS, metal, sheetrock, and cabinetry installations.",
+      icon: Building
+    },
+    {
+      title: "Project Management",
+      description: "Dedicated project management from consultation through final walkthrough.",
+      icon: Clock
     }
   ];
 
   const schema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    "name": "Disaster Construction Services in Texas",
-    "description": "Professional disaster construction services in Texas. Complete reconstruction, emergency repairs, and post-disaster construction. Licensed, insured, and serving Houston & statewide.",
+    "name": "Construction Services in Texas",
+    "description": "Professional construction services in Texas including roofing, framing, exterior, and interior work. Licensed, insured, and serving Houston & statewide.",
     "url": "https://unitedccr.com/disaster-restoration/construction-services",
     "provider": {
       "@type": "LocalBusiness",
@@ -98,41 +98,41 @@ const ConstructionServices = () => {
         "name": "Texas"
       }
     },
-    "serviceType": "Disaster Construction Services",
+    "serviceType": "Construction Services",
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
-      "name": "Disaster Construction Services",
+      "name": "Construction Services",
       "itemListElement": [
         {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Disaster Reconstruction",
-            "description": "Complete reconstruction of properties damaged by disasters"
+            "name": "Roofing Services",
+            "description": "All flat roof and shingle roof applications, metal roofing systems, and complete roof replacement."
           }
         },
         {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Emergency Repairs",
-            "description": "Emergency structural repairs and stabilization"
+            "name": "Framing Services",
+            "description": "Metal and wood framing for commercial and residential structures."
           }
         },
         {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Post-Disaster Construction",
-            "description": "Construction services after fire, water, or storm damage"
+            "name": "Exterior Services",
+            "description": "Brick, stucco, EIFS, and metal exterior applications."
           }
         },
         {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Restoration Construction",
-            "description": "Complete restoration construction and rebuilding"
+            "name": "Interior Services",
+            "description": "Framing, sheetrock, paint, carpentry, cabinetry, and complete interior finishes."
           }
         }
       ]
@@ -142,9 +142,9 @@ const ConstructionServices = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEOHead 
-        title="Disaster Construction Services in Texas | Emergency Repairs & Reconstruction - United CCR"
-        description="Professional disaster construction services in Texas. Complete reconstruction, emergency repairs, and post-disaster construction. Licensed, insured, and serving Houston & statewide. Call (832) 683-7433."
-        keywords="disaster construction services Texas, emergency repairs, reconstruction, post-disaster construction, Houston construction services, United CCR"
+        title="Construction Services in Texas | Roofing, Framing, Exterior & Interior - United CCR"
+        description="Professional construction services in Texas including roofing, framing, exterior, and interior work. Licensed, insured, and serving Houston & statewide. Call (832) 683-7433."
+        keywords="construction services Texas, roofing services, framing services, exterior services, interior services, brick stucco EIFS metal, sheetrock paint carpentry cabinetry, Houston construction, United CCR"
         canonical="https://unitedccr.com/disaster-restoration/construction-services"
         schema={schema}
       />
@@ -155,11 +155,10 @@ const ConstructionServices = () => {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
-              Disaster Construction Services in Texas
+              Construction Services in Texas
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-white/90 max-w-3xl mx-auto">
-              Professional disaster construction specialists with emergency response. 
-              Complete reconstruction and restoration services after disaster damage.
+              Professional construction specialists for roofing, framing, exterior, and interior work. Licensed, insured, and serving Houston & statewide.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:8326837433">
@@ -183,10 +182,10 @@ const ConstructionServices = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary mb-6 leading-tight">
-              Disaster Construction & Reconstruction Services
+              Construction Services
             </h2>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
-              From emergency repairs to complete reconstruction, we handle all aspects of disaster construction with professional expertise.
+              Comprehensive construction services including roofing, framing, exterior, and interior work with professional craftsmanship.
             </p>
           </div>
 
@@ -220,10 +219,10 @@ const ConstructionServices = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary mb-6 leading-tight">
-              Our Disaster Construction Process
+              Our Construction Process
             </h2>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
-              We follow a systematic approach to ensure complete disaster construction and reconstruction with minimal disruption.
+              We follow a systematic approach to ensure complete construction services with minimal disruption and maximum quality.
             </p>
           </div>
 
@@ -248,10 +247,10 @@ const ConstructionServices = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary mb-6 leading-tight">
-              Why Choose United CCR for Disaster Construction?
+              Why Choose United CCR for Construction?
             </h2>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
-              As licensed disaster construction specialists, we provide fast response, professional service, and complete construction solutions.
+              As licensed construction specialists, we provide professional service, quality craftsmanship, and complete construction solutions.
             </p>
           </div>
 
@@ -276,10 +275,10 @@ const ConstructionServices = () => {
       <section className="py-20 bg-gradient-to-r from-primary to-primary-dark">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
-            Disaster Construction Emergency? We're Available 24/7/365
+            Construction Services in Texas
           </h2>
           <p className="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
-            Don't wait when disaster strikes your Texas property. Contact United CCR immediately for fast, professional disaster construction services.
+            Professional construction specialists for roofing, framing, exterior, and interior work. Contact United CCR today for your project.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="tel:8326837433">
